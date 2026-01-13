@@ -1,0 +1,12 @@
+# 忽略虚拟环境
+venv/
+__pycache__/
+
+# 忽略用户数据和隐私
+user_data/
+user_data_163/
+user_data_court/
+
+# 忽略临时文件
+tmpclaude*
+*.log
